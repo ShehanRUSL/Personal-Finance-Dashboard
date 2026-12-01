@@ -204,29 +204,6 @@ Personal-Finance-Dashboard/
 
 ---
 
-## 🚀 How to Use
-
-1. Download the Excel workbook from this repository.
-2. Open the file using Microsoft Excel Desktop.
-3. Enable editing if required.
-4. Enable macros only if you trust the workbook and its source.
-5. Navigate to the Dashboard worksheet.
-6. Use the slicers to filter financial information.
-7. Explore the charts, KPIs, and financial goals.
-8. Use the interactive buttons to control the dashboard.
-
-> Note: The workbook uses the `.xlsm` format to preserve 
-> VBA functionality. Microsoft Excel Desktop is recommended 
-> for the complete dashboard experience.
-
----
-
-## 📥 Download Project
-
-[Download Personal Finance Dashboard](./Personal_Finance_Dashboard.xlsm)
-
----
-
 ## 💡 Learning Outcomes
 
 Through this project, I gained practical experience in 
